@@ -1,0 +1,5 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,INCOME_WEALTH_QUANTILE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+1986,A,0,Based on data from CMSHBS. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,426,B50,PT,2025-08-11T00:00:00,2017,25.9
+1994,A,0,Based on data from CMSHBS. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,426,B50,PT,2025-08-11T00:00:00,2017,31.0
+2002,A,0,Based on data from CMSHBS. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,426,B50,PT,2025-08-11T00:00:00,2017,24.7
+2017,A,0,Based on data from CMSHBS. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,426,B50,PT,2025-08-11T00:00:00,2017,21.0

@@ -1,0 +1,19 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,ACTIVITY,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Integrated Labour Force Survey,SL_ISV_IFEM,426,None,Y_GE15,None,PT,2025-03-15T00:00:00,2019,80.85
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Integrated Labour Force Survey,SL_ISV_IFEM,426,None,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2019,99.1
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Integrated Labour Force Survey,SL_ISV_IFEM,426,None,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2019,73.1
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Integrated Labour Force Survey,SL_ISV_IFEM,426,F,Y_GE15,None,PT,2025-03-15T00:00:00,2019,81.06
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Integrated Labour Force Survey,SL_ISV_IFEM,426,F,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2019,98.17
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Integrated Labour Force Survey,SL_ISV_IFEM,426,F,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2019,77.22
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Integrated Labour Force Survey,SL_ISV_IFEM,426,M,Y_GE15,None,PT,2025-03-15T00:00:00,2019,80.7
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Integrated Labour Force Survey,SL_ISV_IFEM,426,M,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2019,99.43
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Integrated Labour Force Survey,SL_ISV_IFEM,426,M,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2019,68.97
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Integrated Labour Force Survey,SL_ISV_IFEM_19ICLS,426,None,Y_GE15,None,PT,2025-03-15T00:00:00,2019,76.3
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Integrated Labour Force Survey,SL_ISV_IFEM_19ICLS,426,None,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2019,97.47
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Integrated Labour Force Survey,SL_ISV_IFEM_19ICLS,426,None,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2019,73.1
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Integrated Labour Force Survey,SL_ISV_IFEM_19ICLS,426,F,Y_GE15,None,PT,2025-03-15T00:00:00,2019,78.67
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Integrated Labour Force Survey,SL_ISV_IFEM_19ICLS,426,F,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2019,95.3
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Integrated Labour Force Survey,SL_ISV_IFEM_19ICLS,426,F,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2019,77.22
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Integrated Labour Force Survey,SL_ISV_IFEM_19ICLS,426,M,Y_GE15,None,PT,2025-03-15T00:00:00,2019,74.18
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Integrated Labour Force Survey,SL_ISV_IFEM_19ICLS,426,M,Y_GE15,ISIC4_A,PT,2025-03-15T00:00:00,2019,98.35
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Integrated Labour Force Survey,SL_ISV_IFEM_19ICLS,426,M,Y_GE15,ISIC4_BTU,PT,2025-03-15T00:00:00,2019,68.97

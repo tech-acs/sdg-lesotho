@@ -1,0 +1,53 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,COMPOSITE_BREAKDOWN,ACTIVITY,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,BASE_PER,Value
+2012,A,0,"UN Statistics Division, Country Files from the UNSD/UNEP data collection on environment statistics (available at: https://unstats.un.org/unsd/envstats/country_files) - UNSD/UNEP Questionnaire",EN_EWT_GENPCAP,426,None,None,KG,2025-03-21T00:00:00,2015,,,50.27454
+2014,A,0,"UN Statistics Division, Country Files from the UNSD/UNEP data collection on environment statistics (available at: https://unstats.un.org/unsd/envstats/country_files) - UNSD/UNEP Questionnaire",EN_EWT_GENPCAP,426,None,None,KG,2025-03-21T00:00:00,2015,,,57.27262
+2015,A,0,"UN Statistics Division, Country Files from the UNSD/UNEP data collection on environment statistics (available at: https://unstats.un.org/unsd/envstats/country_files) - UNSD/UNEP Questionnaire",EN_EWT_GENPCAP,426,None,None,KG,2025-03-21T00:00:00,2015,,,47.20274
+2012,A,0,Bureau of Statistics,EN_EWT_GENV,426,None,None,T,2025-03-21T00:00:00,2015,"For the year 2014 and 2015, the data source is country reports from the Basel convention website (www.basel.int).",,103300.0
+2014,A,0,Bureau of Statistics,EN_EWT_GENV,426,None,None,T,2025-03-21T00:00:00,2015,"For the year 2014 and 2015, the data source is country reports from the Basel convention website (www.basel.int).",,120000.0
+2015,A,0,Bureau of Statistics,EN_EWT_GENV,426,None,None,T,2025-03-21T00:00:00,2015,"For the year 2014 and 2015, the data source is country reports from the Basel convention website (www.basel.int).",,100000.0
+2007,A,0,Bureau of Statistics,EN_HAZ_EXP,426,None,None,T,2025-03-21T00:00:00,2019,All the hazardous waste generated was exported and none was imported since the country does not have facilities to dispose such waste.,,1061.4
+2008,A,0,Bureau of Statistics,EN_HAZ_EXP,426,None,None,T,2025-03-21T00:00:00,2019,All the hazardous waste generated was exported and none was imported since the country does not have facilities to dispose such waste.,,36.307
+2009,A,0,Bureau of Statistics,EN_HAZ_EXP,426,None,None,T,2025-03-21T00:00:00,2019,All the hazardous waste generated was exported and none was imported since the country does not have facilities to dispose such waste.,,32.123
+2010,A,0,Bureau of Statistics,EN_HAZ_EXP,426,None,None,T,2025-03-21T00:00:00,2019,All the hazardous waste generated was exported and none was imported since the country does not have facilities to dispose such waste.,,37.189
+2012,A,0,Bureau of Statistics,EN_HAZ_EXP,426,None,None,T,2025-03-21T00:00:00,2019,All the hazardous waste generated was exported and none was imported since the country does not have facilities to dispose such waste.,,75.0
+2013,A,0,Bureau of Statistics,EN_HAZ_EXP,426,None,None,T,2025-03-21T00:00:00,2019,All the hazardous waste generated was exported and none was imported since the country does not have facilities to dispose such waste.,,827.8
+2014,A,0,Bureau of Statistics,EN_HAZ_EXP,426,None,None,T,2025-03-21T00:00:00,2019,All the hazardous waste generated was exported and none was imported since the country does not have facilities to dispose such waste.,,712.29
+2015,A,0,Bureau of Statistics,EN_HAZ_EXP,426,None,None,T,2025-03-21T00:00:00,2019,All the hazardous waste generated was exported and none was imported since the country does not have facilities to dispose such waste.,,880.0
+2016,A,0,Bureau of Statistics,EN_HAZ_EXP,426,None,None,T,2025-03-21T00:00:00,2019,All the hazardous waste generated was exported and none was imported since the country does not have facilities to dispose such waste.,,1290.5
+2017,A,0,Bureau of Statistics,EN_HAZ_EXP,426,None,None,T,2025-03-21T00:00:00,2019,All the hazardous waste generated was exported and none was imported since the country does not have facilities to dispose such waste.,,876.0
+2018,A,0,Bureau of Statistics,EN_HAZ_EXP,426,None,None,T,2025-03-21T00:00:00,2019,All the hazardous waste generated was exported and none was imported since the country does not have facilities to dispose such waste.,,580.0
+2019,A,0,Bureau of Statistics,EN_HAZ_EXP,426,None,None,T,2025-03-21T00:00:00,2019,All the hazardous waste generated was exported and none was imported since the country does not have facilities to dispose such waste.,,282.279
+2012,A,0,UNEP / WESR,EN_HAZ_GENGDP,426,None,None,KG_PER_CON_USD,2025-03-21T00:00:00,2019,,2015,3e-05
+2013,A,0,UNEP / WESR,EN_HAZ_GENGDP,426,None,None,KG_PER_CON_USD,2025-03-21T00:00:00,2019,,2015,0.00037
+2014,A,0,UNEP / WESR,EN_HAZ_GENGDP,426,None,None,KG_PER_CON_USD,2025-03-21T00:00:00,2019,,2015,0.00031
+2015,A,0,UNEP / WESR,EN_HAZ_GENGDP,426,None,None,KG_PER_CON_USD,2025-03-21T00:00:00,2019,,2015,0.00037
+2016,A,0,UNEP / WESR,EN_HAZ_GENGDP,426,None,None,KG_PER_CON_USD,2025-03-21T00:00:00,2019,,2015,0.00053
+2017,A,0,UNEP / WESR,EN_HAZ_GENGDP,426,None,None,KG_PER_CON_USD,2025-03-21T00:00:00,2019,,2015,0.00037
+2018,A,0,UNEP / WESR,EN_HAZ_GENGDP,426,None,None,KG_PER_CON_USD,2025-03-21T00:00:00,2019,,2015,0.00025
+2019,A,0,UNEP / WESR,EN_HAZ_GENGDP,426,None,None,KG_PER_CON_USD,2025-03-21T00:00:00,2019,,2015,0.00012
+2012,A,0,Bureau of Statistics,EN_HAZ_GENV,426,None,None,T,2025-03-21T00:00:00,2019,"For the year 2013 the waste comprised of waste oil, asbestos containing material and hydrocarbons contaminated soil.",,75.0
+2013,A,0,Bureau of Statistics,EN_HAZ_GENV,426,None,None,T,2025-03-21T00:00:00,2019,"For the year 2013 the waste comprised of waste oil, asbestos containing material and hydrocarbons contaminated soil.",,827.8
+2014,A,0,Bureau of Statistics,EN_HAZ_GENV,426,None,None,T,2025-03-21T00:00:00,2019,"For the year 2013 the waste comprised of waste oil, asbestos containing material and hydrocarbons contaminated soil.",,712.29
+2015,A,0,Bureau of Statistics,EN_HAZ_GENV,426,None,None,T,2025-03-21T00:00:00,2019,"For the year 2013 the waste comprised of waste oil, asbestos containing material and hydrocarbons contaminated soil.",,880.0
+2016,A,0,Bureau of Statistics,EN_HAZ_GENV,426,None,None,T,2025-03-21T00:00:00,2019,"For the year 2013 the waste comprised of waste oil, asbestos containing material and hydrocarbons contaminated soil.",,1290.5
+2017,A,0,Bureau of Statistics,EN_HAZ_GENV,426,None,None,T,2025-03-21T00:00:00,2019,"For the year 2013 the waste comprised of waste oil, asbestos containing material and hydrocarbons contaminated soil.",,876.0
+2018,A,0,Bureau of Statistics,EN_HAZ_GENV,426,None,None,T,2025-03-21T00:00:00,2019,"For the year 2013 the waste comprised of waste oil, asbestos containing material and hydrocarbons contaminated soil.",,580.0
+2019,A,0,Bureau of Statistics,EN_HAZ_GENV,426,None,None,T,2025-03-21T00:00:00,2019,"For the year 2013 the waste comprised of waste oil, asbestos containing material and hydrocarbons contaminated soil.",,282.279
+2012,A,0,UNEP / WESR,EN_HAZ_PCAP,426,None,None,KG,2025-03-21T00:00:00,2019,,,0.0365
+2013,A,0,UNEP / WESR,EN_HAZ_PCAP,426,None,None,KG,2025-03-21T00:00:00,2019,,,0.39914
+2014,A,0,UNEP / WESR,EN_HAZ_PCAP,426,None,None,KG,2025-03-21T00:00:00,2019,,,0.33996
+2015,A,0,UNEP / WESR,EN_HAZ_PCAP,426,None,None,KG,2025-03-21T00:00:00,2019,,,0.41538
+2016,A,0,UNEP / WESR,EN_HAZ_PCAP,426,None,None,KG,2025-03-21T00:00:00,2019,,,0.60195
+2017,A,0,UNEP / WESR,EN_HAZ_PCAP,426,None,None,KG,2025-03-21T00:00:00,2019,,,0.40357
+2018,A,0,UNEP / WESR,EN_HAZ_PCAP,426,None,None,KG,2025-03-21T00:00:00,2019,,,0.26387
+2019,A,0,UNEP / WESR,EN_HAZ_PCAP,426,None,None,KG,2025-03-21T00:00:00,2019,,,0.12683
+2006,A,0,Bureau of Statistics,EN_MWT_GENV,426,None,None,T,2025-03-21T00:00:00,2016,"Data measured in households not in tonnes and comprises of (irregularly collected,communal refuse dump, own refuse dump,no rubbish disposal,other and burnt) and source of data is Solid waste report 2015/16.",,802389500.0
+2011,A,0,Bureau of Statistics,EN_MWT_GENV,426,None,None,T,2025-03-21T00:00:00,2016,"Data measured in households not in tonnes and comprises of (irregularly collected,communal refuse dump, own refuse dump,no rubbish disposal,other and burnt) and source of data is Solid waste report 2015/16.",,14645000.0
+2016,A,0,Bureau of Statistics,EN_MWT_GENV,426,None,None,T,2025-03-21T00:00:00,2016,"Data measured in households not in tonnes and comprises of (irregularly collected,communal refuse dump, own refuse dump,no rubbish disposal,other and burnt) and source of data is Solid waste report 2015/16.",,21496000.0
+2006,A,0,Bureau of Statistics,EN_MWT_IMP,426,None,None,T,2025-03-21T00:00:00,2006,Data (measured in tons) is the solid waste report 2015/16 and is only for Maseru district.,,0.0
+2011,A,0,Bureau of Statistics,EN_MWT_TREATV,426,WT_OTHERWM,None,T,2025-03-21T00:00:00,2016,"Data for other means of management/disposal comprises of (own refuse dump,burnt, roadside dumping,burying pit,communal refuse dump,communal collected).",,433176000.0
+2016,A,0,Bureau of Statistics,EN_MWT_TREATV,426,WT_OTHERWM,None,T,2025-03-21T00:00:00,2016,"Data for other means of management/disposal comprises of (own refuse dump,burnt, roadside dumping,burying pit,communal refuse dump,communal collected).",,515961000.0
+2012,A,0,Bureau of Statistics,EN_TWT_GENV,426,None,ISIC4_B,T,2025-03-21T00:00:00,2012,,,9312200.2
+2006,A,0,Bureau of Statistics,EN_TWT_GENV,426,None,ISIC4_C,T,2025-03-21T00:00:00,2006,Source:  Data for the year 2006 is solid waste report 2015/16.,,16378200.2
+2006,A,0,Bureau of Statistics,EN_TWT_GENV,426,None,ISIC4_S,T,2025-03-21T00:00:00,2006,Source:  Data for the year 2006 is solid waste report 2015/16. The value for other economic activities in 2006 is a combination of commercial and small scale enterprises as per the baseline Assessment of waste Management in Maseru city 2006.,,727863000.0
+2006,A,0,Bureau of Statistics,EN_TWT_GENV,426,None,ISIC4_T,T,2025-03-21T00:00:00,2006,Source:  Data for the year 2006 is solid waste report 2015/16.,,26556300.0

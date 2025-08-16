@@ -1,0 +1,69 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,COMPOSITE_BREAKDOWN,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2004,A,0,Data based on the ITU DataHub,IT_NET_BBND,426,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.00112
+2005,A,0,Data based on the ITU DataHub,IT_NET_BBND,426,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.0023
+2007,A,0,Data based on the ITU DataHub,IT_NET_BBND,426,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.00563
+2008,A,0,Data based on the ITU DataHub,IT_NET_BBND,426,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.00712
+2009,A,0,Data based on the ITU DataHub,IT_NET_BBND,426,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.02019
+2010,A,0,Data based on the ITU DataHub,IT_NET_BBND,426,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.02004
+2011,A,0,Data based on the ITU DataHub,IT_NET_BBND,426,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.06648
+2012,A,0,Data based on the ITU DataHub,IT_NET_BBND,426,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.08042
+2013,A,0,Data based on the ITU DataHub,IT_NET_BBND,426,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.11062
+2014,A,0,Data based on the ITU DataHub,IT_NET_BBND,426,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.07221
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,426,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.09798
+2016,A,0,Data based on the ITU DataHub,IT_NET_BBND,426,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.10467
+2017,A,0,Data based on the ITU DataHub,IT_NET_BBND,426,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.22349
+2018,A,0,Data based on the ITU DataHub,IT_NET_BBND,426,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.26392
+2019,A,0,Data based on the ITU DataHub,IT_NET_BBND,426,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.20902
+2020,A,0,Data based on the ITU DataHub,IT_NET_BBND,426,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.22632
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,426,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.35365
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,426,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.39753
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,426,None,PER_100_POP,2025-03-03T00:00:00,2023,,0.38374
+2012,A,0,Data based on the ITU DataHub,IT_NET_BBND,426,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.07005
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,426,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,426,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,426,IS_256KT2M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2012,A,0,Data based on the ITU DataHub,IT_NET_BBND,426,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00093
+2014,A,0,Data based on the ITU DataHub,IT_NET_BBND,426,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0613
+2015,A,0,Data based on the ITU DataHub,IT_NET_BBND,426,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.05669
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,426,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,426,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,426,IS_2MT10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.0
+2012,A,0,Data based on the ITU DataHub,IT_NET_BBND,426,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.00034
+2014,A,0,Data based on the ITU DataHub,IT_NET_BBND,426,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.01457
+2021,A,0,Data based on the ITU DataHub,IT_NET_BBND,426,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.35365
+2022,A,0,Data based on the ITU DataHub,IT_NET_BBND,426,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.39753
+2023,A,0,Data based on the ITU DataHub,IT_NET_BBND,426,IS_GE10M,PER_100_POP,2025-03-03T00:00:00,2023,,0.38374
+2004,A,0,Lesotho Communications Authority,IT_NET_BBNDN,426,None,NUMBER,2025-03-24T00:00:00,2023,"Upon close review with the MNOs, it was established that fixed broadband subscriptions are 7998",22.0
+2005,A,0,Lesotho Communications Authority,IT_NET_BBNDN,426,None,NUMBER,2025-03-24T00:00:00,2023,"Upon close review with the MNOs, it was established that fixed broadband subscriptions are 7998",45.0
+2007,A,0,Lesotho Communications Authority,IT_NET_BBNDN,426,None,NUMBER,2025-03-24T00:00:00,2023,"Upon close review with the MNOs, it was established that fixed broadband subscriptions are 7998",110.0
+2008,A,0,Lesotho Communications Authority,IT_NET_BBNDN,426,None,NUMBER,2025-03-24T00:00:00,2023,"Upon close review with the MNOs, it was established that fixed broadband subscriptions are 7998",140.0
+2009,A,0,Lesotho Communications Authority,IT_NET_BBNDN,426,None,NUMBER,2025-03-24T00:00:00,2023,"Upon close review with the MNOs, it was established that fixed broadband subscriptions are 7998",400.0
+2010,A,0,Lesotho Communications Authority,IT_NET_BBNDN,426,None,NUMBER,2025-03-24T00:00:00,2023,"Upon close review with the MNOs, it was established that fixed broadband subscriptions are 7998",400.0
+2011,A,0,Lesotho Communications Authority,IT_NET_BBNDN,426,None,NUMBER,2025-03-24T00:00:00,2023,"Upon close review with the MNOs, it was established that fixed broadband subscriptions are 7998",1339.0
+2012,A,0,Lesotho Communications Authority,IT_NET_BBNDN,426,None,NUMBER,2025-03-24T00:00:00,2023,"Upon close review with the MNOs, it was established that fixed broadband subscriptions are 7998",1636.0
+2013,A,0,Lesotho Communications Authority,IT_NET_BBNDN,426,None,NUMBER,2025-03-24T00:00:00,2023,"Upon close review with the MNOs, it was established that fixed broadband subscriptions are 7998",2275.0
+2014,A,0,Lesotho Communications Authority,IT_NET_BBNDN,426,None,NUMBER,2025-03-24T00:00:00,2023,"Upon close review with the MNOs, it was established that fixed broadband subscriptions are 7998",1502.0
+2015,A,0,Lesotho Communications Authority,IT_NET_BBNDN,426,None,NUMBER,2025-03-24T00:00:00,2023,"Upon close review with the MNOs, it was established that fixed broadband subscriptions are 7998",2062.0
+2016,A,0,Lesotho Communications Authority,IT_NET_BBNDN,426,None,NUMBER,2025-03-24T00:00:00,2023,"Upon close review with the MNOs, it was established that fixed broadband subscriptions are 7998",2230.0
+2017,A,0,Lesotho Communications Authority,IT_NET_BBNDN,426,None,NUMBER,2025-03-24T00:00:00,2023,"Upon close review with the MNOs, it was established that fixed broadband subscriptions are 7998",4821.0
+2018,A,0,Lesotho Communications Authority,IT_NET_BBNDN,426,None,NUMBER,2025-03-24T00:00:00,2023,"Upon close review with the MNOs, it was established that fixed broadband subscriptions are 7998",5763.0
+2019,A,0,Lesotho Communications Authority,IT_NET_BBNDN,426,None,NUMBER,2025-03-24T00:00:00,2023,"Upon close review with the MNOs, it was established that fixed broadband subscriptions are 7998",4618.0
+2020,A,0,Lesotho Communications Authority,IT_NET_BBNDN,426,None,NUMBER,2025-03-24T00:00:00,2023,"Upon close review with the MNOs, it was established that fixed broadband subscriptions are 7998",5060.0
+2021,A,0,Lesotho Communications Authority,IT_NET_BBNDN,426,None,NUMBER,2025-03-24T00:00:00,2023,"Upon close review with the MNOs, it was established that fixed broadband subscriptions are 7998",7998.0
+2022,A,0,Lesotho Communications Authority,IT_NET_BBNDN,426,None,NUMBER,2025-03-24T00:00:00,2023,"Upon close review with the MNOs, it was established that fixed broadband subscriptions are 7998",9088.0
+2023,A,0,Lesotho Communications Authority,IT_NET_BBNDN,426,None,NUMBER,2025-03-24T00:00:00,2023,"Upon close review with the MNOs, it was established that fixed broadband subscriptions are 7998",8870.0
+2012,A,0,Lesotho Communications Authority,IT_NET_BBNDN,426,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,,1425.0
+2021,A,0,Lesotho Communications Authority,IT_NET_BBNDN,426,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,,0.0
+2022,A,0,Lesotho Communications Authority,IT_NET_BBNDN,426,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,,0.0
+2023,A,0,Lesotho Communications Authority,IT_NET_BBNDN,426,IS_256KT2M,NUMBER,2025-03-24T00:00:00,2023,,0.0
+2012,A,0,Lesotho Communications Authority,IT_NET_BBNDN,426,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,,19.0
+2014,A,0,Lesotho Communications Authority,IT_NET_BBNDN,426,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,,1275.0
+2015,A,0,Lesotho Communications Authority,IT_NET_BBNDN,426,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,,1193.0
+2021,A,0,Lesotho Communications Authority,IT_NET_BBNDN,426,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,,0.0
+2022,A,0,Lesotho Communications Authority,IT_NET_BBNDN,426,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,,0.0
+2023,A,0,Lesotho Communications Authority,IT_NET_BBNDN,426,IS_2MT10M,NUMBER,2025-03-24T00:00:00,2023,,0.0
+2012,A,0,Lesotho Communications Authority,IT_NET_BBNDN,426,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,,7.0
+2014,A,0,Lesotho Communications Authority,IT_NET_BBNDN,426,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,,303.0
+2021,A,0,Lesotho Communications Authority,IT_NET_BBNDN,426,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,,7998.0
+2022,A,0,Lesotho Communications Authority,IT_NET_BBNDN,426,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,,9088.0
+2023,A,0,Lesotho Communications Authority,IT_NET_BBNDN,426,IS_GE10M,NUMBER,2025-03-24T00:00:00,2023,,8870.0

@@ -1,0 +1,3 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2010,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Lesotho 2010 Continuous Multi-Purpose Survey / Household Budget Survey- World Bank SSAPOV serie,SH_XPD_EARN10,426,PT,2024-12-03T00:00:00,2010,4.51
+2010,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Lesotho 2010 Continuous Multi-Purpose Survey / Household Budget Survey- World Bank SSAPOV serie,SH_XPD_EARN25,426,PT,2024-12-03T00:00:00,2010,1.35

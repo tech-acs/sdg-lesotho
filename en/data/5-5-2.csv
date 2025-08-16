@@ -1,0 +1,7 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2006,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Integrated Labour Force Survey,IC_GEN_MGTL,426,F,Y_GE15,PT,2025-03-15T00:00:00,2019,36.94
+2008,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Integrated Labour Force Survey,IC_GEN_MGTL,426,F,Y_GE15,PT,2025-03-15T00:00:00,2019,36.08
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Integrated Labour Force Survey,IC_GEN_MGTL,426,F,Y_GE15,PT,2025-03-15T00:00:00,2019,33.78
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Integrated Labour Force Survey,IC_GEN_MGTL_19ICLS,426,F,Y_GE15,PT,2025-03-15T00:00:00,2019,33.78
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Integrated Labour Force Survey,IC_GEN_MGTN,426,F,Y_GE15,PT,2025-03-15T00:00:00,2019,31.66
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,LFS - Integrated Labour Force Survey,IC_GEN_MGTN_19ICLS,426,F,Y_GE15,PT,2025-03-15T00:00:00,2019,31.66
